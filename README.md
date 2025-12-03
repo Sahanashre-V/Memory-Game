@@ -11,3 +11,6 @@ Flip the cards, match the pairs, and challenge your memory!
 - 🧠 Smart card matching logic  
 - 🔁 Restart / Reset game option  
 - ⚡ Built with Next.js
+
+## 👨‍💻 Built By
+### Sahanashre V  
